@@ -7,27 +7,32 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,650&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=mechanisms-v2" />
+  <link rel="stylesheet" href="styles.css?v=sidebar-tasks-v3" />
 </head>
 <body>
   <aside class="phase-nav" aria-label="Coding dataset">
     <a class="brand" href="?">Theory coding</a>
-    <p class="phase-nav-title">Effect</p>
-    <button type="button" class="kind-btn is-active" data-kind="interaction">Interactions</button>
-    <button type="button" class="kind-btn" data-kind="main">Main effects</button>
-    <p class="phase-nav-title phase-heading">Phase</p>
-    <button type="button" class="phase-btn is-active" data-phase="pre">Pre-ML</button>
-    <button type="button" class="phase-btn" data-phase="post">Post-ML</button>
+    <div class="nav-section" role="group" aria-label="Effect">
+      <p class="phase-nav-title">Effect</p>
+      <button type="button" class="kind-btn is-active" data-kind="interaction">Interactions</button>
+      <button type="button" class="kind-btn" data-kind="main">Main effects</button>
+    </div>
+    <div class="nav-section" role="group" aria-label="Phase">
+      <p class="phase-nav-title">Phase</p>
+      <button type="button" class="phase-btn is-active" data-phase="pre">Pre-ML</button>
+      <button type="button" class="phase-btn" data-phase="post">Post-ML</button>
+    </div>
+    <div class="nav-section" role="group" aria-label="Research task">
+      <p class="phase-nav-title">Task</p>
+      <button type="button" class="task-btn is-active" data-task="racial_inequality">Racial inequality</button>
+      <button type="button" class="task-btn" data-task="gender_inequality">Gender inequality</button>
+    </div>
   </aside>
   <div class="app-shell">
     <header class="site-header"><div class="header-inner">
       <div><p class="eyebrow" id="eyebrow">Human–AI theory building</p><h1 id="page-title">Interaction mechanisms</h1></div>
       <p class="meta" id="run-meta"></p>
     </div></header>
-    <nav class="task-nav" aria-label="Research task">
-      <button type="button" class="task-btn is-active" data-task="racial_inequality">Racial inequality</button>
-      <button type="button" class="task-btn" data-task="gender_inequality">Gender inequality</button>
-    </nav>
     <div class="toolbar">
       <div class="group-nav" id="group-nav" aria-label="Contributor group"></div>
       <div class="filters">
