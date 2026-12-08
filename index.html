@@ -3,61 +3,43 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Moderation coding browser</title>
+  <title>Theory mechanism coding browser</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,650&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=mechanisms-v2" />
 </head>
 <body>
-  <aside class="phase-nav" aria-label="Phase">
-    <p class="phase-nav-title">Phase</p>
+  <aside class="phase-nav" aria-label="Coding dataset">
+    <a class="brand" href="?">Theory coding</a>
+    <p class="phase-nav-title">Effect</p>
+    <button type="button" class="kind-btn is-active" data-kind="interaction">Interactions</button>
+    <button type="button" class="kind-btn" data-kind="main">Main effects</button>
+    <p class="phase-nav-title phase-heading">Phase</p>
     <button type="button" class="phase-btn is-active" data-phase="pre">Pre-ML</button>
     <button type="button" class="phase-btn" data-phase="post">Post-ML</button>
   </aside>
-
   <div class="app-shell">
-    <header class="site-header">
-      <div class="header-inner">
-        <div>
-          <p class="eyebrow" id="eyebrow">Human–AI theory building · SOI moderation</p>
-          <h1>Moderation coding browser</h1>
-        </div>
-        <p class="meta" id="run-meta"></p>
-      </div>
-    </header>
-
-    <nav class="task-nav" aria-label="Task">
+    <header class="site-header"><div class="header-inner">
+      <div><p class="eyebrow" id="eyebrow">Human–AI theory building</p><h1 id="page-title">Interaction mechanisms</h1></div>
+      <p class="meta" id="run-meta"></p>
+    </div></header>
+    <nav class="task-nav" aria-label="Research task">
       <button type="button" class="task-btn is-active" data-task="racial_inequality">Racial inequality</button>
       <button type="button" class="task-btn" data-task="gender_inequality">Gender inequality</button>
     </nav>
-
     <div class="toolbar">
-      <div class="group-nav" id="group-nav" aria-label="Group"></div>
+      <div class="group-nav" id="group-nav" aria-label="Contributor group"></div>
       <div class="filters">
-        <label class="search">
-          <span>Search ID</span>
-          <input id="search" type="search" placeholder="participant id" autocomplete="off" />
-        </label>
-        <label class="filter">
-          <span>Classification</span>
-          <select id="class-filter">
-            <option value="">All pair classifications</option>
-            <option value="terminal_curvature">terminal_curvature</option>
-            <option value="mixed_terminal">mixed_terminal</option>
-            <option value="nonterminal_upstream_interaction">nonterminal_upstream_interaction</option>
-            <option value="restatement_only">restatement_only</option>
-            <option value="not_addressed">not_addressed</option>
-            <option value="unclear">unclear</option>
-          </select>
-        </label>
+        <label><span>Search contributor</span><input id="search" type="search" placeholder="Name or contributor ID" autocomplete="off" /></label>
+        <label><span>Discussion</span><select id="discussion-filter"><option value="">All units</option><option value="yes">Discussed</option><option value="no">Not discussed</option></select></label>
+        <label><span>Mechanism</span><select id="mechanism-filter"></select></label>
       </div>
     </div>
-
-    <p class="status" id="status"></p>
+    <p class="status" id="status" role="status">Loading coding data…</p>
     <main id="list" class="theory-list"></main>
+    <nav class="pagination" aria-label="Results pages"><button id="previous" type="button">Previous</button><span id="page-info"></span><button id="next" type="button">Next</button></nav>
   </div>
-
-  <script src="app.js"></script>
+  <script src="app.js?v=mechanisms-v2"></script>
 </body>
 </html>
